@@ -125,11 +125,25 @@ $CATALINA_HOME/bin/startup.bat  # Windows
 
 ## 📸 Capturas de pantalla
 
-> Agrega aquí las capturas de pantalla de la aplicación funcionando:
-> - `docs/01-catalogo.png` — Vista del catálogo
-> - `docs/02-busqueda.png` — Resultado de búsqueda
-> - `docs/03-carrito.png` — Carrito con productos
-> - `docs/04-confirmacion.png` — Pedido confirmado
+### 1. Catálogo de productos
+Vista inicial con los 6 productos, la barra de búsqueda y el filtro de categorías.
+
+![Catálogo](docs/01-catalogo.png)
+
+### 2. Búsqueda y filtrado
+Búsqueda por texto "mouse" combinada con el filtro de categoría "Periféricos".
+
+![Búsqueda](docs/02-busqueda.png)
+
+### 3. Carrito de compras
+Carrito con varios productos (incluyendo uno con cantidad 2 por haber sido agregado dos veces) mostrando subtotales y total.
+
+![Carrito](docs/03-carrito.png)
+
+### 4. Pedido confirmado
+Vista de confirmación tras presionar "Confirmar pedido" — la sesión del carrito se vacía.
+
+![Confirmación](docs/04-confirmacion.png)
 
 ---
 
